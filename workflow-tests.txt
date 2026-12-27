@@ -1,0 +1,15 @@
+PASS rejected 全新目录
+PASS rejected 源码目录之外
+PASS rejected 摘要不可作证
+PASS rejected 非法假设迁移
+PASS rejected 前级未通过
+PASS rejected 失败清单不全
+PASS rejected 缺本轮正式证据
+PASS rejected 仅限条件观察
+PASS five stages with synthetic runs
+PASS rejected 缺作者确认
+PASS rejected 漂移
+PASS rejected 独立新会话
+PASS 9 role packets, marker isolation, simulated approvals and independent receipts
+PASS rejected 已变
+PASS clean transfer and unchanged source project

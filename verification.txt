@@ -1,0 +1,45 @@
+PASS rejected 泄漏
+PASS rejected 计划改变
+PASS abstract held
+PASS rejected 不可比 steps
+PASS rejected 不可比 training_scope
+PASS rejected 不可比 tuning_budget
+PASS 3 synthetic pairs, gain 0.25
+PASS budget, 4 packet allowlists and reviewer manuscript only
+PASS rejected 日志改变
+PASS restored log, budget intentionally exhausted
+{
+  "status": "受限，逐项复核",
+  "flags": [
+    "tokens 预算耗尽"
+  ],
+  "pending": [],
+  "full": [
+    "Agarwal2021"
+  ],
+  "pairs": [
+    [
+      1,
+      2.0,
+      1.75,
+      0.25
+    ],
+    [
+      2,
+      3.0,
+      2.75,
+      0.25
+    ],
+    [
+      3,
+      4.0,
+      3.75,
+      0.25
+    ]
+  ],
+  "median_gain": 0.25,
+  "gpu_minutes": 0,
+  "tokens": 500,
+  "wall_minutes": 1,
+  "plan_sha256": "d8033644e218eec925aa28b52f7875b0d714105cf42b11b577caa1c9a10a2a1e"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Agarwal2021",
+    "title": "Deep Reinforcement Learning at the Edge of the Statistical Precipice",
+    "source": "https://arxiv.org/pdf/2108.13264v4",
+    "access": "full",
+    "method_locator": "PDF p.6 Fig.6，DER 多次抽样检验分层 bootstrap 区间覆盖率",
+    "result_locator": "PDF p.8 Fig.9 及其讨论",
+    "task": "Atari 200M，55 个游戏，sticky actions",
+    "baseline": "图9中同批算法按不同汇总量比较",
+    "metric": "median 与 IQM",
+    "finding": "改变汇总量可改变算法排序。",
+    "limit": "这是多任务基准上的现象，不能据此指定无人机单任务的最少种子数。",
+    "relation": "评价方法相关，未验证本项目机制",
+    "control": "预先指定主指标，另报分任务结果和汇总量敏感性。"
+  }
+]
